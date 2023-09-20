@@ -1,5 +1,3 @@
-Advanced Selenium Automation Framework
-
 Welcome to the Advanced-Selenium-Automation-Framework, A hybrid test automation framework based on:
 
 * Selenium WebDriver
